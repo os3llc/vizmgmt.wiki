@@ -18,7 +18,7 @@ Quick layout of the proposed architecture of this solution.
  -- Visitor GUI
  -- iOS Application
  
- === PostgreSQL Database ===
+## PostgreSQL Database
  - devices
  -- id (SERIAL PRIMARY KEY)
  -- name (varchar[128])
@@ -55,7 +55,7 @@ Quick layout of the proposed architecture of this solution.
  -- checkout (timestamp)
  -- badged (boolean)
  
- === Apache + PHP ===
+## Apache + PHP
  - Apache Modules: SSL, Rewrite, PHP
  - PHP Extensions: LDAP, PostgreSQL, GD/Image
  - Slim PHP Framework
@@ -94,14 +94,14 @@ Quick layout of the proposed architecture of this solution.
  -- /visit/display/:vid (GET) -> Display a visit based on visit id.
  -- /visit/checkout (POST) -> Mark a visitor as checked out based on visit id.
  
- === LDAP ===
+## LDAP
  - Host LDAP Configurable to point to AD, OpenLDAP, eDirectory, etc.
  -- Query for host information
  -- Authentication for Management & Web GUI
  - Visitor LDAP Configurable to point to existing LDAP directory/ou, or use OpenLDAP
  -- Store visitor information
  
- === Devices ===
+## Devices
  - Visitor GUI
  -- Registration
  -- Check In/Out
