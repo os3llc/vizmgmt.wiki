@@ -1,6 +1,6 @@
 Quick layout of the proposed architecture of this solution.
 
- == Architecture ==
+# Architecture
  - PostgreSQL Database
  -- Configuration Parameters
  -- Visits
