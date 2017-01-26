@@ -2,21 +2,21 @@ Quick layout of the proposed architecture of this solution.
 
 # Architecture
 * PostgreSQL Database
-** Configuration Parameters
- -- Visits
- -- Host DB
- -- Kiosk Devices
- - Apache + PHP
- -- Management UI
- -- Web GUI
- -- REST API
- -- Visitor GUI
- - LDAP
- -- Host LDAP
- -- Visitor LDAP
- - Devices
- -- Visitor GUI
- -- iOS Application
+  *Configuration Parameters
+  *Visits
+  *Host DB
+  *Kiosk Devices
+* Apache + PHP
+  * Management UI
+  * Web GUI
+  * REST API
+  * Visitor GUI
+* LDAP
+  * Host LDAP
+  * Visitor LDAP
+* Devices
+  * Visitor GUI
+  * iOS Application
  
 ## PostgreSQL Database
  - devices
