@@ -1,8 +1,8 @@
 Quick layout of the proposed architecture of this solution.
 
 # Architecture
- - PostgreSQL Database
- -- Configuration Parameters
+* PostgreSQL Database
+** Configuration Parameters
  -- Visits
  -- Host DB
  -- Kiosk Devices
